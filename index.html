@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="styles.css"></head>
 <body data-page="index.html"><header id="site-header"></header>
 <main>
-<section class="hero">
+<section class="hero hero-photo">
   <div class="wrap">
     <div class="hero-logo rv"><img src="logo.png" alt="Logo Wanted P1"></div>
     <span class="launch rv"><i></i>Em desenvolvimento · lançamento no fim de outubro</span>
@@ -27,7 +27,7 @@
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
         Entrar no Discord
       </a>
-      <a href="servidor.html" class="btn btn-ghost">Conhecer o servidor</a>
+      <a href="#previa" class="btn btn-ghost">Ver a prévia</a>
     </div>
   </div>
 </section>
@@ -48,6 +48,32 @@
     </div>
   </div>
 </section>
+
+<section id="previa">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Prévia do servidor</span><h2>Primeiras imagens do mapa</h2><p class="lead">Capturas reais do mapa em desenvolvimento. Ainda faltam partes, e muita coisa vai melhorar até o lançamento.</p></div>
+    <div class="gallery">
+      <button class="shot big" type="button" data-full="img/previa/01.jpg" data-cap="Centro da cidade visto de cima"><img src="img/previa/01-p.jpg" alt="Centro da cidade visto de cima" loading="lazy"><span>Centro da cidade visto de cima</span></button>
+      <button class="shot" type="button" data-full="img/previa/02.jpg" data-cap="Prédios coloridos do centro"><img src="img/previa/02-p.jpg" alt="Prédios coloridos do centro" loading="lazy"><span>Prédios coloridos do centro</span></button>
+      <button class="shot" type="button" data-full="img/previa/03.jpg" data-cap="Lojas de rua"><img src="img/previa/03-p.jpg" alt="Lojas de rua" loading="lazy"><span>Lojas de rua</span></button>
+      <button class="shot" type="button" data-full="img/previa/04.jpg" data-cap="Vista com a ponte ao fundo"><img src="img/previa/04-p.jpg" alt="Vista com a ponte ao fundo" loading="lazy"><span>Vista com a ponte ao fundo</span></button>
+      <button class="shot" type="button" data-full="img/previa/05.jpg" data-cap="Prédio com a marca Wanted"><img src="img/previa/05-p.jpg" alt="Prédio com a marca Wanted" loading="lazy"><span>Prédio com a marca Wanted</span></button>
+      <button class="shot big" type="button" data-full="img/previa/06.jpg" data-cap="Parque com pista de skate"><img src="img/previa/06-p.jpg" alt="Parque com pista de skate" loading="lazy"><span>Parque com pista de skate</span></button>
+      <button class="shot" type="button" data-full="img/previa/07.jpg" data-cap="Quarteirão comercial"><img src="img/previa/07-p.jpg" alt="Quarteirão comercial" loading="lazy"><span>Quarteirão comercial</span></button>
+      <button class="shot" type="button" data-full="img/previa/08.jpg" data-cap="Rua ao lado do trem elevado"><img src="img/previa/08-p.jpg" alt="Rua ao lado do trem elevado" loading="lazy"><span>Rua ao lado do trem elevado</span></button>
+      <button class="shot" type="button" data-full="img/previa/09.jpg" data-cap="Esquina de lojas"><img src="img/previa/09-p.jpg" alt="Esquina de lojas" loading="lazy"><span>Esquina de lojas</span></button>
+      <button class="shot" type="button" data-full="img/previa/10.jpg" data-cap="Arranha-céus do centro"><img src="img/previa/10-p.jpg" alt="Arranha-céus do centro" loading="lazy"><span>Arranha-céus do centro</span></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+  <button class="lb-btn lb-prev" type="button" aria-label="Anterior">‹</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Próxima">›</button>
+  <button class="lb-btn lb-close" type="button" aria-label="Fechar">×</button>
+</dialog>
 
 <section>
   <div class="wrap">
@@ -82,6 +108,21 @@
     setTimeout(tick, 1000);
   }
   tick();
+})();
+(function () {
+  const shots = [...document.querySelectorAll(".shot")];
+  const lb = document.getElementById("lightbox"), img = document.getElementById("lb-img"), cap = document.getElementById("lb-cap");
+  let i = 0;
+  const show = n => { i = (n + shots.length) % shots.length; img.src = shots[i].dataset.full; img.alt = shots[i].dataset.cap; cap.textContent = `${i + 1} / ${shots.length} · ${shots[i].dataset.cap}`; };
+  shots.forEach((b, n) => b.addEventListener("click", () => { show(n); lb.showModal(); }));
+  lb.querySelector(".lb-prev").onclick = () => show(i - 1);
+  lb.querySelector(".lb-next").onclick = () => show(i + 1);
+  lb.querySelector(".lb-close").onclick = () => lb.close();
+  lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); });
+  let x0 = null;
+  lb.addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
+  lb.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
 })();
 </script>
 </body></html>
