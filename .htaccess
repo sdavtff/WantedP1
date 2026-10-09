@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.html
+
+# Força HTTPS (os cookies de login exigem)
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Bloqueia arquivos internos
+RedirectMatch 404 /\.git
+<FilesMatch "(^\.|wp1_secret\.php|README\.md)">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

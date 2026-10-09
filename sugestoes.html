@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sugestões · Wanted P1</title><meta name="description" content="Envie sugestões e veja as perguntas frequentes da plataforma Wanted P1."><link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css"></head>
+<body data-page="sugestoes.html"><header id="site-header"></header><main>
+<section class="page-hero"><div class="wrap"><span class="eyebrow">Sugestões da comunidade</span><h1>Você também pode fazer parte do projeto</h1><p class="lead">Tem alguma ideia para melhorar o site? Envie sua sugestão. A comunidade poderá propor funcionalidades, melhorias visuais e novos recursos para as próximas etapas.</p></div></section>
+<section><div class="wrap split">
+<form id="form" novalidate>
+<label for="f-nome">Nome ou apelido<input id="f-nome" maxlength="40" autocomplete="nickname" placeholder="Ex.: Lucas_RBX"><span class="err" id="e-nome" hidden></span></label>
+<label for="f-cat">Categoria<select id="f-cat"><option value="">Escolha uma categoria</option><option>Nova funcionalidade</option><option>Design e interface</option><option>Integração com Roblox</option><option>Loja de itens</option><option>Outras ideias</option></select><span class="err" id="e-cat" hidden></span></label>
+<label for="f-msg">Sugestão<textarea id="f-msg" maxlength="800" placeholder="Descreva sua ideia em poucas linhas"></textarea><span class="count" id="count">0 / 800</span><span class="err" id="e-msg" hidden></span></label>
+<input class="hp" id="f-site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn btn-red" type="submit" id="send">Enviar sugestão</button>
+<div class="status" id="status" role="status" hidden></div></form>
+<div class="faq"><h2 style="font-size:1.6rem;margin-bottom:8px">Perguntas frequentes</h2>
+<details><summary>O desenvolvimento realmente será gratuito?</summary><p class="ans">Sim. A proposta é não cobrar pelo trabalho de desenvolvimento combinado. Eventuais despesas externas serão alinhadas previamente.</p></details>
+<details><summary>O site terá login com a conta Roblox?</summary><p class="ans">Essa funcionalidade está prevista e deverá utilizar um fluxo oficial de autenticação compatível com o Roblox, após a configuração necessária.</p></details>
+<details><summary>A loja estará funcionando desde o lançamento?</summary><p class="ans">Não. Nesta primeira etapa, a loja ficará identificada como "EM BREVE". A implementação dependerá da estrutura criada dentro do jogo e da integração técnica posterior.</p></details>
+<details><summary>Podemos sugerir funcionalidades?</summary><p class="ans">Sim. A comunidade poderá enviar ideias para avaliação e possível implementação.</p></details>
+<details><summary>Será possível usar um domínio próprio?</summary><p class="ans">Sim, desde que o domínio esteja disponível e a hospedagem permita sua configuração.</p></details>
+<details><summary>Precisamos fornecer alguma coisa?</summary><p class="ans">Para a integração futura da loja, será necessário preparar a estrutura correspondente dentro do jogo.</p></details>
+</div></div></section>
+</main><footer id="site-footer"></footer><script src="app.js"></script></body></html>
