@@ -1,24 +1,33 @@
-<title>Wanted P1</title>
-<meta name="description" content="Wanted P1: proposta de plataforma web gratuita integrada ao Roblox para a comunidade.">
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wanted P1 · Servidor Roblox</title>
+<meta name="description" content="Wanted P1: servidor de Roblox com mapa inspirado no GTA V. Lançamento previsto para o final de outubro. Entre no Discord e acompanhe.">
+<meta property="og:title" content="Wanted P1"><meta property="og:description" content="Servidor de Roblox com mapa inspirado no GTA V. Entre no Discord.">
+<meta property="og:image" content="logo.png"><meta name="theme-color" content="#070707">
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css">
-<body data-page="index.html">
-<header id="site-header"></header>
+<link rel="stylesheet" href="styles.css"></head>
+<body data-page="index.html"><header id="site-header"></header>
 <main>
 <section class="hero">
   <div class="wrap">
     <div class="hero-logo rv"><img src="logo.png" alt="Logo Wanted P1"></div>
-    <h1 class="rv">Uma nova experiência para a <em>Wanted P1</em></h1>
-    <p class="lead rv">Uma plataforma personalizada para conectar o site ao jogo, facilitar o acesso dos jogadores e abrir novas possibilidades para a sua comunidade.</p>
-    <div class="actions rv">
-      <a href="funcionalidades.html" class="btn btn-red">Conhecer as funcionalidades</a>
-      <a href="sugestoes.html" class="btn btn-ghost">Enviar uma sugestão</a>
+    <span class="launch rv"><i></i>Em desenvolvimento · lançamento no fim de outubro</span>
+    <h1 class="rv">Wanted <em>P1</em></h1>
+    <p class="sub rv">Servidor de Roblox com o mapa do GTA V</p>
+    <div class="count-grid rv" id="countdown" aria-label="Contagem regressiva para o lançamento previsto">
+      <div><b id="cd-d">--</b><span>Dias</span></div>
+      <div><b id="cd-h">--</b><span>Horas</span></div>
+      <div><b id="cd-m">--</b><span>Min</span></div>
+      <div><b id="cd-s">--</b><span>Seg</span></div>
     </div>
-    <div class="chips rv">
-      <span class="chip"><i></i>Integração com o jogo</span>
-      <span class="chip"><i></i>Personalização</span>
-      <span class="chip"><i></i>Experiência dos jogadores</span>
+    <p class="note rv" style="border:0;padding:0">Previsão para 31 de outubro. A data pode mudar, e os avisos saem primeiro no Discord.</p>
+    <div class="actions rv">
+      <a data-discord href="https://discord.gg/U636cPPFhk" class="btn btn-discord">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
+        Entrar no Discord
+      </a>
+      <a href="servidor.html" class="btn btn-ghost">Conhecer o servidor</a>
     </div>
   </div>
 </section>
@@ -26,59 +35,53 @@
 <section>
   <div class="wrap split">
     <div class="stack">
-      <span class="eyebrow">A proposta</span>
-      <h2>Um site feito para a sua comunidade</h2>
-      <p class="lead">A proposta é desenvolver gratuitamente um site personalizado para a comunidade, com integração ao Roblox, sistema de contas, conexão com o servidor e uma estrutura preparada para futuras funcionalidades.</p>
-      <p class="lead">O objetivo é oferecer uma experiência mais organizada, moderna e integrada, tanto dentro quanto fora do jogo.</p>
+      <span class="eyebrow">O servidor</span>
+      <h2>A cidade do GTA V dentro do Roblox</h2>
+      <p class="lead">A Wanted P1 está construindo um servidor de Roblox com um mapa inspirado no GTA V. O mapa ainda está sendo finalizado, e a meta é abrir para os jogadores até o fim de outubro.</p>
+      <p class="lead">Quem entrar no Discord agora acompanha o desenvolvimento de perto e fica sabendo do lançamento antes de todo mundo.</p>
+      <div class="actions" style="justify-content:flex-start"><a href="servidor.html" class="btn btn-ghost">Ver o andamento</a></div>
     </div>
     <div class="benefits">
-      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><rect x="4" y="10" width="16" height="12" rx="2"/><rect x="24" y="22" width="16" height="12" rx="2"/><path d="M20 16h6v6"/></svg><div><h3>Integração</h3><p>Conexão entre a plataforma web e o jogo.</p></div></div>
-      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><circle cx="22" cy="22" r="14"/><path d="M22 8v28M8 22h14"/><circle cx="29" cy="15" r="3" fill="#e3122b"/></svg><div><h3>Personalização</h3><p>Identidade visual adaptada à comunidade.</p></div></div>
-      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><rect x="6" y="24" width="8" height="14"/><rect x="18" y="16" width="8" height="22"/><rect x="30" y="6" width="8" height="32"/></svg><div><h3>Expansão</h3><p>Estrutura preparada para receber novas funcionalidades.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><path d="M6 36V14l10-6 12 6 10-6v22l-10 6-12-6z"/><path d="M16 8v22M28 14v22"/></svg><div><h3>Mapa do GTA V</h3><p>Uma cidade grande para explorar, inspirada no mapa do GTA V.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><circle cx="22" cy="22" r="14"/><path d="M22 13v9l6 4"/></svg><div><h3>Em desenvolvimento</h3><p>O mapa ainda não está completo. A previsão de lançamento é o fim de outubro.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 44 44" fill="none" stroke="#e3122b" stroke-width="2"><rect x="6" y="10" width="32" height="22" rx="4"/><path d="M14 38h16"/><circle cx="17" cy="21" r="2" fill="#e3122b"/><circle cx="27" cy="21" r="2" fill="#e3122b"/></svg><div><h3>Comunidade no Discord</h3><p>Novidades, avisos de lançamento e contato com a equipe.</p></div></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="free-box">
+    <div class="discord-band">
       <div class="stack">
-        <span class="eyebrow">Projeto gratuito</span>
-        <h2>Sem custo pelo desenvolvimento</h2>
-        <p class="lead">A proposta é desenvolver o site e suas funcionalidades acordadas sem cobrar pelo trabalho de desenvolvimento. O objetivo é construir uma plataforma útil para a comunidade e evoluí-la com a participação dos próprios jogadores.</p>
-        <p class="note">Custos externos, como domínio, hospedagem ou serviços de terceiros, não estão incluídos e serão combinados previamente, caso sejam necessários.</p>
+        <span class="eyebrow">Discord oficial</span>
+        <h2>Entre antes do lançamento</h2>
+        <p class="lead">O Discord é onde tudo acontece primeiro: novidades do mapa, data de abertura e avisos da equipe.</p>
       </div>
-      <div class="price">R$ 0,00<small>Desenvolvimento gratuito</small></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap split">
-    <div class="stack">
-      <span class="eyebrow">Domínio personalizado</span>
-      <h2>Com a identidade da sua comunidade</h2>
-      <p class="lead">O site poderá ser configurado para utilizar um domínio personalizado, de acordo com a disponibilidade do domínio e as configurações de hospedagem. O endereço pode seguir o nome da comunidade. Nenhum domínio foi registrado até o momento.</p>
-    </div>
-    <div class="stack" style="align-self:center">
-      <div class="url">https://<span>wantedp1</span>.com.br</div>
-      <p class="note">Exemplo ilustrativo. O domínio final depende de disponibilidade e da escolha da comunidade.</p>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap">
-    <div class="hero-logo"><img src="logo.png" alt="Logo Wanted P1"></div>
-    <h2>Vamos construir algo incrível para a comunidade?</h2>
-    <p class="lead">Uma plataforma criada para aproximar o site, o jogo e os jogadores. Com a participação de todos, o projeto poderá evoluir e receber novas funcionalidades.</p>
-    <div class="actions">
-      <a href="sugestoes.html" class="btn btn-red">Enviar sugestão</a>
-      <a data-discord href="https://discord.gg/U636cPPFhk" class="btn btn-ghost">Entrar no Discord</a>
+      <a data-discord href="https://discord.gg/U636cPPFhk" class="btn btn-discord" style="justify-self:start">Entrar no Discord</a>
     </div>
   </div>
 </section>
 </main>
 <footer id="site-footer"></footer>
 <script src="app.js"></script>
-</body>
+<script>
+(function () {
+  const target = new Date("2026-10-31T23:59:59-03:00").getTime();
+  const el = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, "0");
+  function tick() {
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      document.getElementById("countdown").innerHTML = '<div style="grid-column:1/-1"><b>Lançamento</b><span>Confira o Discord</span></div>';
+      return;
+    }
+    el("cd-d").textContent = Math.floor(diff / 864e5);
+    el("cd-h").textContent = pad(Math.floor(diff / 36e5) % 24);
+    el("cd-m").textContent = pad(Math.floor(diff / 6e4) % 60);
+    el("cd-s").textContent = pad(Math.floor(diff / 1e3) % 60);
+    setTimeout(tick, 1000);
+  }
+  tick();
+})();
+</script>
+</body></html>

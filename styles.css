@@ -175,3 +175,30 @@ footer{border-top:1px solid var(--line);padding-block:44px;background:#050505}
 .code-box{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px;border:1px dashed var(--red);border-radius:8px;background:#0b0b0b}
 .code-box code{flex:1;min-width:0;font:600 1.05rem var(--display);color:var(--fg);word-break:break-word;user-select:all}
 .howto{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--muted)}
+
+/* ===== Wanted P1: divulgação ===== */
+.hero h1{max-width:12ch}
+.hero .sub{font:600 clamp(.95rem,2.4vw,1.15rem) var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.launch{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid rgba(227,18,43,.5);border-radius:999px;background:rgba(227,18,43,.1);font:600 .8rem var(--display);letter-spacing:.14em;text-transform:uppercase}
+.launch i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,18,43,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(227,18,43,0)}100%{box-shadow:0 0 0 0 rgba(227,18,43,0)}}
+.btn-discord{background:#5865f2;color:#fff}
+.btn-discord:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(88,101,242,.45)}
+.btn-discord svg{width:20px;height:20px}
+.count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%;max-width:460px}
+.count-grid div{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px 6px;text-align:center}
+.count-grid b{display:block;font:700 clamp(1.6rem,6vw,2.4rem)/1 var(--display);font-variant-numeric:tabular-nums}
+.count-grid span{font:500 .68rem var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.road{display:grid;gap:0;max-width:720px}
+.road li{list-style:none;display:grid;grid-template-columns:28px 1fr;gap:16px;padding-bottom:26px;position:relative}
+.road li::before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:var(--line)}
+.road li:last-child::before{display:none}
+.road .dot{width:28px;height:28px;border-radius:50%;border:2px solid var(--red);display:grid;place-items:center;background:var(--bg)}
+.road .done .dot{background:var(--red)}
+.road .now .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
+.road h3{font-size:1.05rem;margin-bottom:4px}
+.road p{color:var(--muted);font-size:.95rem}
+.road ol{padding:0;margin:0}
+.discord-band{border:1px solid rgba(88,101,242,.45);border-radius:16px;padding:clamp(26px,5vw,48px);background:radial-gradient(ellipse at 100% 0,rgba(88,101,242,.2),transparent 60%),radial-gradient(ellipse at 0 100%,rgba(227,18,43,.18),transparent 60%),var(--bg2);display:grid;grid-template-columns:1.3fr auto;gap:28px;align-items:center}
+.discord-band>*{min-width:0}
+@media(max-width:720px){.discord-band{grid-template-columns:1fr}}

@@ -8,14 +8,13 @@ const CONFIG = {
 
 const PAGES = [
   ["index.html", "Início"],
-  ["funcionalidades.html", "Funcionalidades"],
-  ["integracao.html", "Integração com Roblox"],
+  ["servidor.html", "O servidor"],
   ["loja.html", "Loja"],
-  ["sugestoes.html", "Sugestões"]
+  [CONFIG.discordUrl, "Discord"]
 ];
 const current = document.body.dataset.page;
 const logo = (cls) => `<span class="${cls}"><img src="${CONFIG.logoUrl}" alt="Logo ${CONFIG.communityName}"></span>`;
-const links = PAGES.map(([h, l]) => `<li><a href="${h}"${h === current ? ' aria-current="page"' : ""}>${l}</a></li>`).join("");
+const links = PAGES.map(([h, l]) => `<li><a href="${h}"${h === current ? ' aria-current="page"' : ""}${h.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${l}</a></li>`).join("");
 
 /* Cabeçalho */
 const header = document.getElementById("site-header");
@@ -36,10 +35,10 @@ if (footer) footer.innerHTML = `
     <div class="foot">
       <div class="stack" style="gap:12px">
         <a href="index.html" class="logo">${logo("logo-mark")}<span class="logo-name">${CONFIG.communityName}</span></a>
-        <p class="note">Projeto independente, criado para a comunidade.</p>
+        <p class="note">Servidor de Roblox com mapa inspirado no GTA V. Lançamento previsto para o final de outubro.</p>
         <a class="btn btn-ghost" style="justify-self:start" href="${CONFIG.discordUrl}" target="_blank" rel="noopener">Entrar no Discord</a>
       </div>
-      <div><h4>Navegação</h4><ul>${PAGES.map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>
+      <div><h4>Navegação</h4><ul>${PAGES.map(([h, l]) => `<li><a href="${h}"${h.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${l}</a></li>`).join("")}</ul></div>
       <div><h4>Legal</h4><ul>
         <li><a href="#privacidade">Política de privacidade</a></li>
         <li><a href="#termos">Termos de uso</a></li>
@@ -49,7 +48,7 @@ if (footer) footer.innerHTML = `
     <div class="doc" id="termos"><strong>Termos de uso:</strong> o documento completo será publicado junto com o lançamento da plataforma.</div>
     <div class="legal">
       <span>© ${new Date().getFullYear()} ${CONFIG.communityName}.</span>
-      <span>Roblox é uma marca de seus respectivos proprietários. Este projeto é independente e não representa necessariamente uma iniciativa oficial do Roblox.</span>
+      <span>Roblox e GTA V são marcas de seus respectivos proprietários. A Wanted P1 é um projeto independente, sem ligação oficial com a Roblox Corporation ou a Rockstar Games.</span>
     </div>
   </div>`;
 
